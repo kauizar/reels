@@ -4,7 +4,7 @@ Cada vídeo é um tema completo e independente (nada de "parte 1 / parte 2").
 
 | # | Quarta | Tema | Status |
 |---|---|---|---|
-| 1 | 02/12/2026 | A Segunda Guerra Mundial completa (das causas ao fim, 1933–1945) | a escrever |
+| 1 | 02/12/2026 | A Segunda Guerra Mundial completa (das causas ao fim, 1933–1945) | escrito (29/11, ops/semanas/2026-W49/roteiros/L-2026-12-02.txt, 34.930 caracteres) |
 | 2 | 16/12/2026 | A Guerra Fria completa (1945–1991) | a escrever |
 | 3 | 06/01/2027 | (próximo: definir com o dono — sugestões: Primeira Guerra Mundial completa, Queda do Império Romano, Conflito Israel–Palestina explicado, Ascensão da China) | — |
 
