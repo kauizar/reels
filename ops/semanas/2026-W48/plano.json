@@ -536,7 +536,8 @@
         "S O S"
       ],
       "status": "roteiro",
-      "obs": "Dono mudou para 2 Shorts/dia em 26/11"
+      "obs": "Dono mudou para 2 Shorts/dia em 26/11",
+      "erro": "Publicador 12h 29/11: mp4 ausente no repo (404); não narrado/renderizado"
     },
     {
       "id": "S-2026-11-29-2",
