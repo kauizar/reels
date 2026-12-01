@@ -83,7 +83,7 @@
    "legenda_tt": "Seu coração para por um instante. Um raio acabou de atravessar o seu corpo. 👀\nO que acontece com o corpo humano quando um raio te atinge: trinta mil graus, coração, marcas na pele e por que noventa por cento sobrevivem. O Brasil é o país com mais raios no mundo.\nEscreve aqui: você já viu um raio cair perto de você?\n\n#oqueaconteceria #curiosidades #raio #corpohumano #ciencia #natureza #fyp #foryou",
    "capa": "ATINGIDO POR RAIO",
    "cta_teste": "escreve_aqui",
-   "status": "roteiro",
+   "status": "erro",
    "palavras_chave": [
     "trinta mil graus",
     "cinco vezes",
@@ -91,7 +91,8 @@
     "massagem cardíaca",
     "noventa por cento",
     "setenta e oito milhões"
-   ]
+   ],
+   "erro": "Publicador 12h: plano W49 não aprovado (aprovado=false) e atingido-por-raio.mp4 não existe no repo (404); item ainda em roteiro. Não publicado."
   },
   {
    "id": "S-2026-12-01-2",
