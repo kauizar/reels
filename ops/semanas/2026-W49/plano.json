@@ -172,7 +172,7 @@
    "legenda_tt": "Você abre os olhos e o ano é 1990. Seu celular? Virou um enfeite. Quase ninguém nunca viu um. 👀\nComo seria acordar no Brasil de 1990: sem celular, orelhão com ficha, inflação de mais de mil e seiscentos por cento, Plano Collor, Copa da Itália e a web recém-nascida.\nManda pra quem sobreviveria com você em 1990.\n\n#oqueaconteceria #curiosidades #anos90 #nostalgia #historia #brasil #fyp #foryou",
    "capa": "ACORDEI EM 1990",
    "cta_teste": "manda_pra",
-   "status": "roteiro",
+   "status": "erro",
    "palavras_chave": [
     "1990",
     "orelhão",
@@ -180,7 +180,8 @@
     "mil e seiscentos por cento",
     "cruzeiro",
     "Caniggia"
-   ]
+   ],
+   "erro": "publicador 02/12 19h: não publicado — plano W49 não aprovado e acordar-em-1990.mp4 ausente (404)"
   },
   {
    "id": "S-2026-12-03-1",
